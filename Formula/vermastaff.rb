@@ -2,8 +2,8 @@ class Vermastaff < Formula
   desc "AI workforce operating system for your Mac"
   # Public URL — the GitHub source repo may be private (brew audit --online).
   homepage "https://www.npmjs.com/package/@verma-consulting/vermastaff"
-  url "https://registry.npmjs.org/@verma-consulting/vermastaff/-/vermastaff-0.4.4.tgz"
-  sha256 "44d0182bbc26e6afb7846424101f170ea53cc610fa1990838085198528674dd9"
+  url "https://registry.npmjs.org/@verma-consulting/vermastaff/-/vermastaff-0.4.5.tgz"
+  sha256 "89e3d056f72e54d17003ce93e5b855fb2cbb79afa445813c108144f73f6ff73f"
   license :cannot_represent
 
   depends_on "node"
